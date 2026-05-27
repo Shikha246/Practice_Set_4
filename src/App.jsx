@@ -8,7 +8,7 @@ export default function App(){
     // Here <id> should be your user input.
   function SearchDirectory(){
   const [userid,setuserId] = useState("");
-  const [getdataDirectory,showGetDatatDirectory]= useState("");
+  const [getdataDirectory,showGetDatatDirectory]= useState({});
   const handleInput =(event)=>{
     setuserId(event.target.value);
   }
